@@ -1,0 +1,15 @@
+db.users.find();
+# it will show the whole user document/table 
+
+db.users.fin({name:"ankit"})
+#this will particularyly find only the document with name ankit
+
+db.users.find({ age: { $gt: 25 } }); 
+#this will show o/p by filtering the document that the user is greater by 25
+
+
+db.users.find({ 
+$or: [{ age: { $gt: 25 } }, { "address.city": "New York" }] 
+}); 
+#this code show users whose age is either greater than 25 or who live in "New York". 
+
